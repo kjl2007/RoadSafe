@@ -1,0 +1,46 @@
+﻿# Python / Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+
+# Datasets & Large Archives (Kaggle dataset files > 100MB)
+*.zip
+*.tar.gz
+*.rar
+archive*/
+*.csv
+backend/uploads/*.csv
+backend/processed/*.csv
+backend/processed/*.pkl
+backend/models/*.joblib
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & Config
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
